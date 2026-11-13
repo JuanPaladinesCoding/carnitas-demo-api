@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: carnitas-demo-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/catalogo/zonas-envio
+    envVars:
+      - key: DB_URL          # jdbc:postgresql://HOST/DB?sslmode=require  (de Neon)
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: FRONTEND_URL    # https://TU-DEMO.pages.dev
+        sync: false
+      - key: DDL_AUTO
+        value: update
+      - key: EMISOR_RAZON_SOCIAL
+        value: Carnicería Demo
+      - key: EMISOR_RUC
+        value: "9999999999001"
+      - key: EMISOR_DIRECCION
+        value: Dirección de demostración

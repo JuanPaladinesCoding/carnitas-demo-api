@@ -1,0 +1,26 @@
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.vscode/
+bin/
+
+.env
+!.env.example
+.neon
+node_modules/
+
+# Neon / Node
+node_modules/
+package.json
+package-lock.json
+.env.local
+.neon/
+.agents/
+skills-lock.json
+neon.ts
